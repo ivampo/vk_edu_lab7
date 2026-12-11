@@ -1,0 +1,6 @@
+first_pid=37181
+killed_at=2026-12-09T17:52:02.526+03:00 signal=SIGKILL pid=37181
+first_exit_code=137
+2026-12-09T17:52:36.952+03:00 iceberg_rows_during_pause=75
+restarted_at=2026-12-09T17:54:02.532+03:00 pause_seconds=120.006
+restarted_pid=39184

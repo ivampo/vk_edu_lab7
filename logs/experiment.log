@@ -1,0 +1,41 @@
+2026-12-09T17:47:22.845+03:00 whole vacancy_id=107198611 result=('удалённо', 3.529795332928188)
+2026-12-09T17:47:26.047+03:00 whole vacancy_id=106633548 result=('удалённо', 3.201633207965642)
+2026-12-09T17:47:28.168+03:00 whole vacancy_id=107211465 result=('удалённо', 2.1200860840035602)
+2026-12-09T17:47:30.353+03:00 whole vacancy_id=106653125 result=('удалённо', 2.185844583902508)
+2026-12-09T17:47:33.115+03:00 whole vacancy_id=106379403 result=('удалённо', 2.7619283749954775)
+2026-12-09T17:47:36.027+03:00 whole vacancy_id=96610425 result=('офис', 2.911809999961406)
+2026-12-09T17:47:38.671+03:00 whole vacancy_id=107185025 result=('удалённо', 2.6435808329842985)
+2026-12-09T17:47:41.163+03:00 whole vacancy_id=107256703 result=('удалённо', 2.4916016249917448)
+2026-12-09T17:47:43.502+03:00 whole vacancy_id=105865176 result=('гибрид', 2.3388999169692397)
+2026-12-09T17:47:45.863+03:00 whole vacancy_id=102345845 result=('гибрид', 2.361088207922876)
+2026-12-09T17:47:48.133+03:00 whole vacancy_id=104381719 result=('гибрид', 2.269901500083506)
+2026-12-09T17:47:50.802+03:00 whole vacancy_id=106706955 result=('гибрид', 2.668687333003618)
+2026-12-09T17:47:52.830+03:00 whole vacancy_id=107246784 result=('офис', 2.0271291660610586)
+2026-12-09T17:47:54.836+03:00 whole vacancy_id=101514782 result=('офис', 2.0062346250051633)
+2026-12-09T17:47:57.177+03:00 whole vacancy_id=107159497 result=('удалённо', 2.3406287089455873)
+2026-12-09T17:48:04.406+03:00 whole vacancy_id=106830009 result=('гибрид', 7.229197165928781)
+2026-12-09T17:48:08.495+03:00 whole vacancy_id=107185689 result=('гибрид', 4.088366792071611)
+2026-12-09T17:48:10.899+03:00 whole vacancy_id=107199831 result=('удалённо', 2.4032616660697386)
+2026-12-09T17:48:13.055+03:00 whole vacancy_id=106123092 result=('удалённо', 2.155862041981891)
+2026-12-09T17:48:15.043+03:00 whole vacancy_id=102211426 result=('гибрид', 1.9883317078929394)
+2026-12-09T17:48:22.021+03:00 chunks {'vacancy_id': 107198611, 'description_chars': 7041, 'chunk_count': 4, 'whole_format': 'удалённо', 'chunk_format': 'гибрид', 'whole_seconds': 3.53, 'chunk_seconds': 6.977, 'chunk_formats': 'удалённо | удалённо | гибрид | гибрид'}
+2026-12-09T17:48:27.742+03:00 chunks {'vacancy_id': 106633548, 'description_chars': 6144, 'chunk_count': 3, 'whole_format': 'удалённо', 'chunk_format': 'гибрид', 'whole_seconds': 3.202, 'chunk_seconds': 5.72, 'chunk_formats': 'удалённо | удалённо | гибрид'}
+2026-12-09T17:48:32.243+03:00 chunks {'vacancy_id': 107211465, 'description_chars': 5861, 'chunk_count': 3, 'whole_format': 'удалённо', 'chunk_format': 'удалённо', 'whole_seconds': 2.12, 'chunk_seconds': 4.5, 'chunk_formats': 'удалённо | удалённо | удалённо'}
+2026-12-09T17:48:36.528+03:00 chunks {'vacancy_id': 106653125, 'description_chars': 5757, 'chunk_count': 3, 'whole_format': 'удалённо', 'chunk_format': 'удалённо', 'whole_seconds': 2.186, 'chunk_seconds': 4.285, 'chunk_formats': 'удалённо | удалённо | удалённо'}
+2026-12-09T17:48:41.963+03:00 chunks {'vacancy_id': 106379403, 'description_chars': 4950, 'chunk_count': 3, 'whole_format': 'удалённо', 'chunk_format': 'гибрид', 'whole_seconds': 2.762, 'chunk_seconds': 5.434, 'chunk_formats': 'удалённо | гибрид | гибрид'}
+2026-12-09T17:48:45.548+03:00 chunks {'vacancy_id': 96610425, 'description_chars': 4340, 'chunk_count': 2, 'whole_format': 'офис', 'chunk_format': 'удалённо', 'whole_seconds': 2.912, 'chunk_seconds': 3.585, 'chunk_formats': 'удалённо | офис'}
+2026-12-09T17:48:49.312+03:00 chunks {'vacancy_id': 107185025, 'description_chars': 4207, 'chunk_count': 2, 'whole_format': 'удалённо', 'chunk_format': 'удалённо', 'whole_seconds': 2.644, 'chunk_seconds': 3.763, 'chunk_formats': 'удалённо | удалённо'}
+2026-12-09T17:48:54.709+03:00 chunks {'vacancy_id': 107256703, 'description_chars': 4056, 'chunk_count': 2, 'whole_format': 'удалённо', 'chunk_format': 'удалённо', 'whole_seconds': 2.492, 'chunk_seconds': 5.397, 'chunk_formats': 'удалённо | удалённо'}
+2026-12-09T17:48:58.194+03:00 chunks {'vacancy_id': 105865176, 'description_chars': 3883, 'chunk_count': 2, 'whole_format': 'гибрид', 'chunk_format': 'удалённо', 'whole_seconds': 2.339, 'chunk_seconds': 3.485, 'chunk_formats': 'удалённо | удалённо'}
+2026-12-09T17:49:01.666+03:00 chunks {'vacancy_id': 102345845, 'description_chars': 3866, 'chunk_count': 2, 'whole_format': 'гибрид', 'chunk_format': 'гибрид', 'whole_seconds': 2.361, 'chunk_seconds': 3.472, 'chunk_formats': 'удалённо | гибрид'}
+2026-12-09T17:49:05.527+03:00 chunks {'vacancy_id': 104381719, 'description_chars': 3798, 'chunk_count': 2, 'whole_format': 'гибрид', 'chunk_format': 'гибрид', 'whole_seconds': 2.27, 'chunk_seconds': 3.861, 'chunk_formats': 'удалённо | гибрид'}
+2026-12-09T17:49:09.362+03:00 chunks {'vacancy_id': 106706955, 'description_chars': 3759, 'chunk_count': 2, 'whole_format': 'гибрид', 'chunk_format': 'гибрид', 'whole_seconds': 2.669, 'chunk_seconds': 3.834, 'chunk_formats': 'гибрид | гибрид'}
+2026-12-09T17:49:12.654+03:00 chunks {'vacancy_id': 107246784, 'description_chars': 3603, 'chunk_count': 2, 'whole_format': 'офис', 'chunk_format': 'удалённо', 'whole_seconds': 2.027, 'chunk_seconds': 3.292, 'chunk_formats': 'офис | удалённо'}
+2026-12-09T17:49:15.957+03:00 chunks {'vacancy_id': 101514782, 'description_chars': 3596, 'chunk_count': 2, 'whole_format': 'офис', 'chunk_format': 'гибрид', 'whole_seconds': 2.006, 'chunk_seconds': 3.302, 'chunk_formats': 'офис | гибрид'}
+2026-12-09T17:49:19.387+03:00 chunks {'vacancy_id': 107159497, 'description_chars': 3579, 'chunk_count': 2, 'whole_format': 'удалённо', 'chunk_format': 'удалённо', 'whole_seconds': 2.341, 'chunk_seconds': 3.429, 'chunk_formats': 'удалённо | удалённо'}
+2026-12-09T17:49:22.576+03:00 chunks {'vacancy_id': 106830009, 'description_chars': 3568, 'chunk_count': 2, 'whole_format': 'гибрид', 'chunk_format': 'гибрид', 'whole_seconds': 7.229, 'chunk_seconds': 3.189, 'chunk_formats': 'удалённо | гибрид'}
+2026-12-09T17:49:26.478+03:00 chunks {'vacancy_id': 107185689, 'description_chars': 3489, 'chunk_count': 2, 'whole_format': 'гибрид', 'chunk_format': 'гибрид', 'whole_seconds': 4.088, 'chunk_seconds': 3.901, 'chunk_formats': 'гибрид | гибрид'}
+2026-12-09T17:49:29.599+03:00 chunks {'vacancy_id': 107199831, 'description_chars': 3245, 'chunk_count': 2, 'whole_format': 'удалённо', 'chunk_format': 'удалённо', 'whole_seconds': 2.403, 'chunk_seconds': 3.121, 'chunk_formats': 'удалённо | удалённо'}
+2026-12-09T17:49:32.958+03:00 chunks {'vacancy_id': 106123092, 'description_chars': 3235, 'chunk_count': 2, 'whole_format': 'удалённо', 'chunk_format': 'удалённо', 'whole_seconds': 2.156, 'chunk_seconds': 3.359, 'chunk_formats': 'удалённо | удалённо'}
+2026-12-09T17:49:36.067+03:00 chunks {'vacancy_id': 102211426, 'description_chars': 3108, 'chunk_count': 2, 'whole_format': 'гибрид', 'chunk_format': 'гибрид', 'whole_seconds': 1.988, 'chunk_seconds': 3.109, 'chunk_formats': 'удалённо | гибрид'}
+2026-12-09T17:49:36.072+03:00 compared=20 changed=7 whole_total_s=55.724 chunks_total_s=81.015 ratio=1.454

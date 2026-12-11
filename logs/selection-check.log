@@ -1,0 +1,5 @@
+silver_rows=3894 exact_descriptions=2953
+checked_by=SQLite_ROW_NUMBER selected_match=150 inspected_until_limit=166 discarded_duplicates=16
+dates {'2024-09-14': 69, '2024-09-13': 36, '2024-09-12': 45}
+first_id 107275588 last_id 106430110
+unique_ids 150 unique_descriptions 150

@@ -1,0 +1,234 @@
+2026-12-09T17:54:02.927+03:00 group=lab7-decision topic=vacancies started
+2026-12-09T17:54:03.016+03:00 vacancies read_offset=75 vacancy_id=107256703
+2026-12-09T17:54:06.175+03:00 answers sent vacancy_id=107256703 grade=middle format=удалённо
+2026-12-09T17:54:06.182+03:00 vacancies committed_offset=76 vacancy_id=107256703
+2026-12-09T17:54:06.182+03:00 vacancies read_offset=76 vacancy_id=107255173
+2026-12-09T17:54:07.506+03:00 answers sent vacancy_id=107255173 grade=junior format=удалённо
+2026-12-09T17:54:07.514+03:00 vacancies committed_offset=77 vacancy_id=107255173
+2026-12-09T17:54:07.514+03:00 vacancies read_offset=77 vacancy_id=107252177
+2026-12-09T17:54:08.939+03:00 answers sent vacancy_id=107252177 grade=senior format=гибрид
+2026-12-09T17:54:08.949+03:00 vacancies committed_offset=78 vacancy_id=107252177
+2026-12-09T17:54:08.949+03:00 vacancies read_offset=78 vacancy_id=107251431
+2026-12-09T17:54:10.593+03:00 answers sent vacancy_id=107251431 grade=senior format=гибрид
+2026-12-09T17:54:10.602+03:00 vacancies committed_offset=79 vacancy_id=107251431
+2026-12-09T17:54:10.602+03:00 vacancies read_offset=79 vacancy_id=107248501
+2026-12-09T17:54:12.027+03:00 answers sent vacancy_id=107248501 grade=middle format=удалённо
+2026-12-09T17:54:12.034+03:00 vacancies committed_offset=80 vacancy_id=107248501
+2026-12-09T17:54:12.034+03:00 vacancies read_offset=80 vacancy_id=107246784
+2026-12-09T17:54:14.047+03:00 answers sent vacancy_id=107246784 grade=senior format=офис
+2026-12-09T17:54:14.054+03:00 vacancies committed_offset=81 vacancy_id=107246784
+2026-12-09T17:54:14.054+03:00 vacancies read_offset=81 vacancy_id=107230635
+2026-12-09T17:54:15.281+03:00 answers sent vacancy_id=107230635 grade=middle format=гибрид
+2026-12-09T17:54:15.295+03:00 vacancies committed_offset=82 vacancy_id=107230635
+2026-12-09T17:54:15.295+03:00 vacancies read_offset=82 vacancy_id=107045223
+2026-12-09T17:54:16.925+03:00 answers sent vacancy_id=107045223 grade=senior format=удалённо
+2026-12-09T17:54:16.933+03:00 vacancies committed_offset=83 vacancy_id=107045223
+2026-12-09T17:54:16.933+03:00 vacancies read_offset=83 vacancy_id=107027586
+2026-12-09T17:54:18.176+03:00 answers sent vacancy_id=107027586 grade=senior format=удалённо
+2026-12-09T17:54:18.185+03:00 vacancies committed_offset=84 vacancy_id=107027586
+2026-12-09T17:54:18.185+03:00 vacancies read_offset=84 vacancy_id=106796635
+2026-12-09T17:54:19.358+03:00 answers sent vacancy_id=106796635 grade=senior format=удалённо
+2026-12-09T17:54:19.366+03:00 vacancies committed_offset=85 vacancy_id=106796635
+2026-12-09T17:54:19.366+03:00 vacancies read_offset=85 vacancy_id=106594031
+2026-12-09T17:54:20.973+03:00 answers sent vacancy_id=106594031 grade=middle format=удалённо
+2026-12-09T17:54:20.983+03:00 vacancies committed_offset=86 vacancy_id=106594031
+2026-12-09T17:54:20.983+03:00 vacancies read_offset=86 vacancy_id=106590542
+2026-12-09T17:54:22.042+03:00 answers sent vacancy_id=106590542 grade=middle format=удалённо
+2026-12-09T17:54:22.051+03:00 vacancies committed_offset=87 vacancy_id=106590542
+2026-12-09T17:54:22.051+03:00 vacancies read_offset=87 vacancy_id=106523905
+2026-12-09T17:54:23.388+03:00 answers sent vacancy_id=106523905 grade=middle format=офис
+2026-12-09T17:54:23.397+03:00 vacancies committed_offset=88 vacancy_id=106523905
+2026-12-09T17:54:23.397+03:00 vacancies read_offset=88 vacancy_id=106521044
+2026-12-09T17:54:24.935+03:00 answers sent vacancy_id=106521044 grade=middle format=офис
+2026-12-09T17:54:24.943+03:00 vacancies committed_offset=89 vacancy_id=106521044
+2026-12-09T17:54:24.943+03:00 vacancies read_offset=89 vacancy_id=106506919
+2026-12-09T17:54:26.351+03:00 answers sent vacancy_id=106506919 grade=middle format=офис
+2026-12-09T17:54:26.359+03:00 vacancies committed_offset=90 vacancy_id=106506919
+2026-12-09T17:54:26.359+03:00 vacancies read_offset=90 vacancy_id=106350000
+2026-12-09T17:54:27.558+03:00 answers sent vacancy_id=106350000 grade=senior format=офис
+2026-12-09T17:54:27.566+03:00 vacancies committed_offset=91 vacancy_id=106350000
+2026-12-09T17:54:27.566+03:00 vacancies read_offset=91 vacancy_id=106333356
+2026-12-09T17:54:29.101+03:00 answers sent vacancy_id=106333356 grade=middle format=удалённо
+2026-12-09T17:54:29.108+03:00 vacancies committed_offset=92 vacancy_id=106333356
+2026-12-09T17:54:29.108+03:00 vacancies read_offset=92 vacancy_id=106050736
+2026-12-09T17:54:30.215+03:00 answers sent vacancy_id=106050736 grade=junior format=гибрид
+2026-12-09T17:54:30.223+03:00 vacancies committed_offset=93 vacancy_id=106050736
+2026-12-09T17:54:30.223+03:00 vacancies read_offset=93 vacancy_id=106042765
+2026-12-09T17:54:31.231+03:00 answers sent vacancy_id=106042765 grade=middle format=офис
+2026-12-09T17:54:31.238+03:00 vacancies committed_offset=94 vacancy_id=106042765
+2026-12-09T17:54:31.238+03:00 vacancies read_offset=94 vacancy_id=105637960
+2026-12-09T17:54:32.729+03:00 answers sent vacancy_id=105637960 grade=junior format=удалённо
+2026-12-09T17:54:32.737+03:00 vacancies committed_offset=95 vacancy_id=105637960
+2026-12-09T17:54:32.737+03:00 vacancies read_offset=95 vacancy_id=104970252
+2026-12-09T17:54:34.228+03:00 answers sent vacancy_id=104970252 grade=middle format=гибрид
+2026-12-09T17:54:34.236+03:00 vacancies committed_offset=96 vacancy_id=104970252
+2026-12-09T17:54:34.236+03:00 vacancies read_offset=96 vacancy_id=104870373
+2026-12-09T17:54:36.008+03:00 answers sent vacancy_id=104870373 grade=middle format=удалённо
+2026-12-09T17:54:36.017+03:00 vacancies committed_offset=97 vacancy_id=104870373
+2026-12-09T17:54:36.017+03:00 vacancies read_offset=97 vacancy_id=102345845
+2026-12-09T17:54:38.127+03:00 answers sent vacancy_id=102345845 grade=senior format=гибрид
+2026-12-09T17:54:38.137+03:00 vacancies committed_offset=98 vacancy_id=102345845
+2026-12-09T17:54:38.137+03:00 vacancies read_offset=98 vacancy_id=102211426
+2026-12-09T17:54:39.960+03:00 answers sent vacancy_id=102211426 grade=senior format=гибрид
+2026-12-09T17:54:39.967+03:00 vacancies committed_offset=99 vacancy_id=102211426
+2026-12-09T17:54:39.967+03:00 vacancies read_offset=99 vacancy_id=101951553
+2026-12-09T17:54:41.388+03:00 answers sent vacancy_id=101951553 grade=junior format=удалённо
+2026-12-09T17:54:41.398+03:00 vacancies committed_offset=100 vacancy_id=101951553
+2026-12-09T17:54:41.398+03:00 vacancies read_offset=100 vacancy_id=101741848
+2026-12-09T17:54:42.723+03:00 answers sent vacancy_id=101741848 grade=middle format=офис
+2026-12-09T17:54:42.732+03:00 vacancies committed_offset=101 vacancy_id=101741848
+2026-12-09T17:54:42.732+03:00 vacancies read_offset=101 vacancy_id=101514782
+2026-12-09T17:54:44.741+03:00 answers sent vacancy_id=101514782 grade=senior format=офис
+2026-12-09T17:54:44.748+03:00 vacancies committed_offset=102 vacancy_id=101514782
+2026-12-09T17:54:44.748+03:00 vacancies read_offset=102 vacancy_id=93315529
+2026-12-09T17:54:46.130+03:00 answers sent vacancy_id=93315529 grade=senior format=гибрид
+2026-12-09T17:54:46.137+03:00 vacancies committed_offset=103 vacancy_id=93315529
+2026-12-09T17:54:46.138+03:00 vacancies read_offset=103 vacancy_id=86299667
+2026-12-09T17:54:47.663+03:00 answers sent vacancy_id=86299667 grade=senior format=офис
+2026-12-09T17:54:47.673+03:00 vacancies committed_offset=104 vacancy_id=86299667
+2026-12-09T17:54:47.673+03:00 vacancies read_offset=104 vacancy_id=83395419
+2026-12-09T17:54:49.223+03:00 answers sent vacancy_id=83395419 grade=middle format=удалённо
+2026-12-09T17:54:49.233+03:00 vacancies committed_offset=105 vacancy_id=83395419
+2026-12-09T17:54:49.233+03:00 vacancies read_offset=105 vacancy_id=107215872
+2026-12-09T17:54:50.285+03:00 answers sent vacancy_id=107215872 grade=junior format=офис
+2026-12-09T17:54:50.292+03:00 vacancies committed_offset=106 vacancy_id=107215872
+2026-12-09T17:54:50.293+03:00 vacancies read_offset=106 vacancy_id=107215774
+2026-12-09T17:54:51.800+03:00 answers sent vacancy_id=107215774 grade=senior format=гибрид
+2026-12-09T17:54:51.809+03:00 vacancies committed_offset=107 vacancy_id=107215774
+2026-12-09T17:54:51.809+03:00 vacancies read_offset=107 vacancy_id=107215171
+2026-12-09T17:54:53.176+03:00 answers sent vacancy_id=107215171 grade=senior format=офис
+2026-12-09T17:54:53.184+03:00 vacancies committed_offset=108 vacancy_id=107215171
+2026-12-09T17:54:53.184+03:00 vacancies read_offset=108 vacancy_id=107214245
+2026-12-09T17:54:54.292+03:00 answers sent vacancy_id=107214245 grade=lead format=офис
+2026-12-09T17:54:54.299+03:00 vacancies committed_offset=109 vacancy_id=107214245
+2026-12-09T17:54:54.299+03:00 vacancies read_offset=109 vacancy_id=107211753
+2026-12-09T17:54:55.655+03:00 answers sent vacancy_id=107211753 grade=senior format=гибрид
+2026-12-09T17:54:55.663+03:00 vacancies committed_offset=110 vacancy_id=107211753
+2026-12-09T17:54:55.663+03:00 vacancies read_offset=110 vacancy_id=107211465
+2026-12-09T17:54:57.663+03:00 answers sent vacancy_id=107211465 grade=middle format=удалённо
+2026-12-09T17:54:57.672+03:00 vacancies committed_offset=111 vacancy_id=107211465
+2026-12-09T17:54:57.672+03:00 vacancies read_offset=111 vacancy_id=107202758
+2026-12-09T17:54:59.099+03:00 answers sent vacancy_id=107202758 grade=junior format=удалённо
+2026-12-09T17:54:59.108+03:00 vacancies committed_offset=112 vacancy_id=107202758
+2026-12-09T17:54:59.108+03:00 vacancies read_offset=112 vacancy_id=107199831
+2026-12-09T17:55:02.366+03:00 answers sent vacancy_id=107199831 grade=senior format=удалённо
+2026-12-09T17:55:02.376+03:00 vacancies committed_offset=113 vacancy_id=107199831
+2026-12-09T17:55:02.376+03:00 vacancies read_offset=113 vacancy_id=107198611
+2026-12-09T17:55:05.668+03:00 answers sent vacancy_id=107198611 grade=middle format=удалённо
+2026-12-09T17:55:05.676+03:00 vacancies committed_offset=114 vacancy_id=107198611
+2026-12-09T17:55:05.676+03:00 vacancies read_offset=114 vacancy_id=107196523
+2026-12-09T17:55:06.884+03:00 answers sent vacancy_id=107196523 grade=middle format=удалённо
+2026-12-09T17:55:06.892+03:00 vacancies committed_offset=115 vacancy_id=107196523
+2026-12-09T17:55:06.892+03:00 vacancies read_offset=115 vacancy_id=107196286
+2026-12-09T17:55:08.346+03:00 answers sent vacancy_id=107196286 grade=middle format=удалённо
+2026-12-09T17:55:08.355+03:00 vacancies committed_offset=116 vacancy_id=107196286
+2026-12-09T17:55:08.355+03:00 vacancies read_offset=116 vacancy_id=107192182
+2026-12-09T17:55:09.973+03:00 answers sent vacancy_id=107192182 grade=senior format=удалённо
+2026-12-09T17:55:09.982+03:00 vacancies committed_offset=117 vacancy_id=107192182
+2026-12-09T17:55:09.982+03:00 vacancies read_offset=117 vacancy_id=107191348
+2026-12-09T17:55:11.613+03:00 answers sent vacancy_id=107191348 grade=senior format=удалённо
+2026-12-09T17:55:11.620+03:00 vacancies committed_offset=118 vacancy_id=107191348
+2026-12-09T17:55:11.620+03:00 vacancies read_offset=118 vacancy_id=107188817
+2026-12-09T17:55:12.922+03:00 answers sent vacancy_id=107188817 grade=junior format=гибрид
+2026-12-09T17:55:12.931+03:00 vacancies committed_offset=119 vacancy_id=107188817
+2026-12-09T17:55:12.931+03:00 vacancies read_offset=119 vacancy_id=107187983
+2026-12-09T17:55:14.331+03:00 answers sent vacancy_id=107187983 grade=senior format=удалённо
+2026-12-09T17:55:14.338+03:00 vacancies committed_offset=120 vacancy_id=107187983
+2026-12-09T17:55:14.338+03:00 vacancies read_offset=120 vacancy_id=107187353
+2026-12-09T17:55:15.880+03:00 answers sent vacancy_id=107187353 grade=senior format=удалённо
+2026-12-09T17:55:15.890+03:00 vacancies committed_offset=121 vacancy_id=107187353
+2026-12-09T17:55:15.890+03:00 vacancies read_offset=121 vacancy_id=107185689
+2026-12-09T17:55:17.885+03:00 answers sent vacancy_id=107185689 grade=middle format=удалённо
+2026-12-09T17:55:17.893+03:00 vacancies committed_offset=122 vacancy_id=107185689
+2026-12-09T17:55:17.893+03:00 vacancies read_offset=122 vacancy_id=107185025
+2026-12-09T17:55:21.783+03:00 answers sent vacancy_id=107185025 grade=senior format=офис
+2026-12-09T17:55:21.795+03:00 vacancies committed_offset=123 vacancy_id=107185025
+2026-12-09T17:55:21.795+03:00 vacancies read_offset=123 vacancy_id=107179819
+2026-12-09T17:55:23.496+03:00 answers sent vacancy_id=107179819 grade=middle format=удалённо
+2026-12-09T17:55:23.505+03:00 vacancies committed_offset=124 vacancy_id=107179819
+2026-12-09T17:55:23.505+03:00 vacancies read_offset=124 vacancy_id=107178911
+2026-12-09T17:55:26.483+03:00 answers sent vacancy_id=107178911 grade=senior format=удалённо
+2026-12-09T17:55:26.491+03:00 vacancies committed_offset=125 vacancy_id=107178911
+2026-12-09T17:55:26.491+03:00 vacancies read_offset=125 vacancy_id=107178471
+2026-12-09T17:55:27.485+03:00 answers sent vacancy_id=107178471 grade=middle format=удалённо
+2026-12-09T17:55:27.492+03:00 vacancies committed_offset=126 vacancy_id=107178471
+2026-12-09T17:55:27.492+03:00 vacancies read_offset=126 vacancy_id=107174797
+2026-12-09T17:55:29.092+03:00 answers sent vacancy_id=107174797 grade=middle format=удалённо
+2026-12-09T17:55:29.100+03:00 vacancies committed_offset=127 vacancy_id=107174797
+2026-12-09T17:55:29.100+03:00 vacancies read_offset=127 vacancy_id=107163382
+2026-12-09T17:55:30.552+03:00 answers sent vacancy_id=107163382 grade=middle format=удалённо
+2026-12-09T17:55:30.561+03:00 vacancies committed_offset=128 vacancy_id=107163382
+2026-12-09T17:55:30.561+03:00 vacancies read_offset=128 vacancy_id=107159497
+2026-12-09T17:55:32.536+03:00 answers sent vacancy_id=107159497 grade=senior format=удалённо
+2026-12-09T17:55:32.543+03:00 vacancies committed_offset=129 vacancy_id=107159497
+2026-12-09T17:55:32.543+03:00 vacancies read_offset=129 vacancy_id=107159429
+2026-12-09T17:55:34.146+03:00 answers sent vacancy_id=107159429 grade=senior format=удалённо
+2026-12-09T17:55:34.155+03:00 vacancies committed_offset=130 vacancy_id=107159429
+2026-12-09T17:55:34.155+03:00 vacancies read_offset=130 vacancy_id=107137311
+2026-12-09T17:55:35.983+03:00 answers sent vacancy_id=107137311 grade=middle format=удалённо
+2026-12-09T17:55:35.992+03:00 vacancies committed_offset=131 vacancy_id=107137311
+2026-12-09T17:55:35.992+03:00 vacancies read_offset=131 vacancy_id=107017983
+2026-12-09T17:55:38.791+03:00 answers sent vacancy_id=107017983 grade=senior format=удалённо
+2026-12-09T17:55:38.801+03:00 vacancies committed_offset=132 vacancy_id=107017983
+2026-12-09T17:55:38.801+03:00 vacancies read_offset=132 vacancy_id=107005863
+2026-12-09T17:55:40.259+03:00 answers sent vacancy_id=107005863 grade=senior format=офис
+2026-12-09T17:55:40.270+03:00 vacancies committed_offset=133 vacancy_id=107005863
+2026-12-09T17:55:40.270+03:00 vacancies read_offset=133 vacancy_id=107005569
+2026-12-09T17:55:41.752+03:00 answers sent vacancy_id=107005569 grade=middle format=удалённо
+2026-12-09T17:55:41.760+03:00 vacancies committed_offset=134 vacancy_id=107005569
+2026-12-09T17:55:41.760+03:00 vacancies read_offset=134 vacancy_id=106996312
+2026-12-09T17:55:43.167+03:00 answers sent vacancy_id=106996312 grade=middle format=офис
+2026-12-09T17:55:43.176+03:00 vacancies committed_offset=135 vacancy_id=106996312
+2026-12-09T17:55:43.176+03:00 vacancies read_offset=135 vacancy_id=106995113
+2026-12-09T17:55:44.753+03:00 answers sent vacancy_id=106995113 grade=middle format=удалённо
+2026-12-09T17:55:44.761+03:00 vacancies committed_offset=136 vacancy_id=106995113
+2026-12-09T17:55:44.761+03:00 vacancies read_offset=136 vacancy_id=106921350
+2026-12-09T17:55:46.104+03:00 answers sent vacancy_id=106921350 grade=senior format=гибрид
+2026-12-09T17:55:46.112+03:00 vacancies committed_offset=137 vacancy_id=106921350
+2026-12-09T17:55:46.112+03:00 vacancies read_offset=137 vacancy_id=106920713
+2026-12-09T17:55:47.857+03:00 answers sent vacancy_id=106920713 grade=middle format=офис
+2026-12-09T17:55:47.867+03:00 vacancies committed_offset=138 vacancy_id=106920713
+2026-12-09T17:55:47.867+03:00 vacancies read_offset=138 vacancy_id=106906004
+2026-12-09T17:55:49.459+03:00 answers sent vacancy_id=106906004 grade=junior format=удалённо
+2026-12-09T17:55:49.469+03:00 vacancies committed_offset=139 vacancy_id=106906004
+2026-12-09T17:55:49.469+03:00 vacancies read_offset=139 vacancy_id=106902842
+2026-12-09T17:55:50.693+03:00 answers sent vacancy_id=106902842 grade=senior format=офис
+2026-12-09T17:55:50.704+03:00 vacancies committed_offset=140 vacancy_id=106902842
+2026-12-09T17:55:50.704+03:00 vacancies read_offset=140 vacancy_id=106877454
+2026-12-09T17:55:51.867+03:00 answers sent vacancy_id=106877454 grade=senior format=удалённо
+2026-12-09T17:55:51.874+03:00 vacancies committed_offset=141 vacancy_id=106877454
+2026-12-09T17:55:51.874+03:00 vacancies read_offset=141 vacancy_id=106737369
+2026-12-09T17:55:53.107+03:00 answers sent vacancy_id=106737369 grade=lead format=удалённо
+2026-12-09T17:55:53.114+03:00 vacancies committed_offset=142 vacancy_id=106737369
+2026-12-09T17:55:53.114+03:00 vacancies read_offset=142 vacancy_id=106706955
+2026-12-09T17:55:56.627+03:00 answers sent vacancy_id=106706955 grade=senior format=офис
+2026-12-09T17:55:56.635+03:00 vacancies committed_offset=143 vacancy_id=106706955
+2026-12-09T17:55:56.635+03:00 vacancies read_offset=143 vacancy_id=106698399
+2026-12-09T17:55:57.939+03:00 answers sent vacancy_id=106698399 grade=middle format=удалённо
+2026-12-09T17:55:57.947+03:00 vacancies committed_offset=144 vacancy_id=106698399
+2026-12-09T17:55:57.947+03:00 vacancies read_offset=144 vacancy_id=106587281
+2026-12-09T17:55:59.530+03:00 answers sent vacancy_id=106587281 grade=middle format=удалённо
+2026-12-09T17:55:59.538+03:00 vacancies committed_offset=145 vacancy_id=106587281
+2026-12-09T17:55:59.538+03:00 vacancies read_offset=145 vacancy_id=106466112
+2026-12-09T17:56:00.741+03:00 answers sent vacancy_id=106466112 grade=senior format=удалённо
+2026-12-09T17:56:00.748+03:00 vacancies committed_offset=146 vacancy_id=106466112
+2026-12-09T17:56:00.748+03:00 vacancies read_offset=146 vacancy_id=106463824
+2026-12-09T17:56:01.928+03:00 answers sent vacancy_id=106463824 grade=junior format=гибрид
+2026-12-09T17:56:01.938+03:00 vacancies committed_offset=147 vacancy_id=106463824
+2026-12-09T17:56:01.938+03:00 vacancies read_offset=147 vacancy_id=106440486
+2026-12-09T17:56:03.286+03:00 answers sent vacancy_id=106440486 grade=senior format=офис
+2026-12-09T17:56:03.296+03:00 vacancies committed_offset=148 vacancy_id=106440486
+2026-12-09T17:56:03.296+03:00 vacancies read_offset=148 vacancy_id=106438196
+2026-12-09T17:56:05.009+03:00 answers sent vacancy_id=106438196 grade=junior format=удалённо
+2026-12-09T17:56:05.016+03:00 vacancies committed_offset=149 vacancy_id=106438196
+2026-12-09T17:56:05.016+03:00 vacancies read_offset=149 vacancy_id=106430110
+2026-12-09T17:56:06.436+03:00 answers sent vacancy_id=106430110 grade=senior format=удалённо
+2026-12-09T17:56:06.445+03:00 vacancies committed_offset=150 vacancy_id=106430110
+%6|1796828286.699|FAIL|rdkafka#consumer-2| [thrd:127.0.0.1:29092/1]: 127.0.0.1:29092/1: Disconnected: connection closed by peer: receive 0 after POLLIN (after 243718ms in state UP)
+%6|1796828286.699|FAIL|rdkafka#consumer-2| [thrd:GroupCoordinator]: GroupCoordinator: 127.0.0.1:29092: Disconnected: connection closed by peer: receive 0 after POLLIN (after 243711ms in state UP)
+%6|1796828286.702|FAIL|rdkafka#consumer-2| [thrd:GroupCoordinator]: GroupCoordinator: 127.0.0.1:29092: Disconnected: connection closed by peer: receive 0 after POLLIN (after 2ms in state APIVERSION_QUERY, 1 identical error(s) suppressed)
+%6|1796828286.756|FAIL|rdkafka#consumer-2| [thrd:127.0.0.1:29092/bootstrap]: 127.0.0.1:29092/bootstrap: Disconnected: connection closed by peer: receive 0 after POLLIN (after 0ms in state APIVERSION_QUERY)
+%6|1796828286.791|FAIL|rdkafka#producer-1| [thrd:127.0.0.1:29092/bootstrap]: 127.0.0.1:29092/bootstrap: Disconnected: connection closed by peer: receive 0 after POLLIN (after 4ms in state APIVERSION_QUERY)
+%6|1796828286.809|FAIL|rdkafka#consumer-2| [thrd:127.0.0.1:29092/1]: 127.0.0.1:29092/1: Disconnected: connection closed by peer: receive 0 after POLLIN (after 0ms in state APIVERSION_QUERY, 1 identical error(s) suppressed)
+%6|1796828286.843|FAIL|rdkafka#producer-1| [thrd:127.0.0.1:29092/1]: 127.0.0.1:29092/1: Disconnected: connection closed by peer: receive 0 after POLLIN (after 0ms in state APIVERSION_QUERY, 1 identical error(s) suppressed)
+2026-12-09T17:58:06.854+03:00 group=lab7-decision stopped

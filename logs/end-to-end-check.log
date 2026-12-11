@@ -1,0 +1,9 @@
+kafka_topic=vacancies first_offset=0 log_end_offset=150 messages=150 unique_ids=150 schema=ok
+kafka_topic=answers first_offset=0 log_end_offset=150 messages=150 unique_ids=150 schema=ok
+iceberg_rows=150 csv_rows=150 kafka_iceberg_csv_equal=150
+column_order=vacancy_id,grade,work_format,model,answered_at
+grades={"junior": 19, "senior": 62, "middle": 58, "lead": 11}
+work_formats={"удалённо": 84, "офис": 37, "гибрид": 29}
+last_commit_before=75 first_read_after=75 first_id_after=107256703 decision_commits=150 sink_commits=150
+active_first_seconds=121.272 active_second_seconds=123.429 active_total_seconds=244.701 active_rate_per_min=36.780
+wall_seconds=365.595 wall_rate_per_min=24.617

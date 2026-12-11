@@ -1,0 +1,5 @@
+.DS_Store
+.idea/
+.venv/
+.runtime/
+__pycache__/
